@@ -7,3 +7,4 @@ honest limitations vs Newton iteration (limma/itrigamma).
 
 Author: Moshe Barak (ORCID 0009-0002-5772-2058), independent researcher.
 License: CC BY 4.0. AI disclosure in paper.
+DOI: [10.5281/zenodo.25584262](https://zenodo.org/records/25584262)
