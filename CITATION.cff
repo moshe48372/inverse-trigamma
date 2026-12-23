@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "An explicit one-line approximation to the inverse trigamma function"
+authors:
+  - family-names: Barak
+    given-names: Moshe
+    orcid: "https://orcid.org/0009-0002-5772-2058"
+date-released: 2026-12-24
+license: CC-BY-4.0
